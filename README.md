@@ -98,3 +98,8 @@ Run Migration
 
  Terminal 2
 -  php artisan reverb:start
+
+hit url
+http://127.0.0.1:8000/pms/login
+username: sakib@gmail.com
+password: 123456
